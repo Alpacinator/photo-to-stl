@@ -1,0 +1,12 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+trimesh>=4.0.0
+shapely>=2.0.0
+tkinterdnd2>=0.4.0
+
+# Optional: AI object selection (Segment Anything).  Install to enable the
+# "AI (SAM)" method in step 6.  Uses your GPU automatically if available.
+# A model file is downloaded automatically on first use.
+#   pip install ultralytics
+# ultralytics>=8.3.0
